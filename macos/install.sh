@@ -10,3 +10,7 @@ fi
 
 echo "› sudo softwareupdate -i -a"
 sudo softwareupdate -i -a
+
+# Clears out that "Last login: ..." message that normally pops up at the start
+# of every session
+touch ~/.hushlogin
