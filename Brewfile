@@ -1,4 +1,4 @@
-tap 'mdogan/zulu'
+tap 'mdogan/zulu', trusted: true
 
 brew 'ack'
 brew 'coreutils'
@@ -23,9 +23,18 @@ cask 'discord'
 cask 'firefox'
 cask 'ghostty'
 cask 'jetbrains-toolbox'
-cask 'jiggler'
+cask 'music-decoy'
 cask 'slack'
 cask 'spotify'
 cask 'vlc'
 cask 'zed'
 cask 'zulu-jdk24'
+
+# Uncomment the following for work computers
+# brew 'gh'
+# cask 'cursor'
+# cask 'hiddenbar'
+# cask 'jiggler'
+# tap 'atlassian/homebrew-acli', trusted: true
+# brew 'acli'
+
