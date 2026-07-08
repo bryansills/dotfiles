@@ -467,7 +467,6 @@ for app in "Activity Monitor" \
 	"Photos" \
 	"Spectacle" \
 	"SystemUIServer" \
-	"Terminal" \
 	"iCal"; do
 	killall "${app}" &> /dev/null
 done
