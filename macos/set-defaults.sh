@@ -131,9 +131,6 @@ defaults write NSGlobalDomain AppleMetricUnits -bool false
 # Set the timezone; see `sudo systemsetup -listtimezones` for other values
 sudo systemsetup -settimezone "America/Chicago" > /dev/null
 
-# Stop iTunes from responding to the keyboard media keys
-launchctl unload -w /System/Library/LaunchAgents/com.apple.rcd.plist 2> /dev/null
-
 # Enable lid wakeup
 sudo pmset -a lidwake 1
 
