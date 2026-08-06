@@ -1,4 +1,5 @@
 tap 'mdogan/zulu', trusted: true
+tap 'android/tap', trusted: true
 
 brew 'ack'
 brew 'coreutils'
@@ -19,6 +20,7 @@ brew 'wget'
 brew 'zsh'
 
 cask '1password'
+cask 'android-cli'
 cask 'discord'
 cask 'firefox'
 cask 'ghostty'
